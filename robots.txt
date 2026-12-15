@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jcastilloc2920.github.io/pielysaludintegral/sitemap.xml
+Sitemap: https://jcastilloc2920.github.io/JCASTILLOC2920.github.io-pielysaludintegral/sitemap.xml
