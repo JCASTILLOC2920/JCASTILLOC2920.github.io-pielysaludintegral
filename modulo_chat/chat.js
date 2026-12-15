@@ -2,13 +2,14 @@
 // JC PATH LAB ELITE
 
 function toggleChat() {
-      const chatWindow = document.getElementById('victoria-chat');
-    chatWindow.classList.toggle('hidden');
+    const chatWindow = document.getElementById('victoria-chat');
+    if (chatWindow) chatWindow.classList.toggle('hidden');
 }
 
 async function sendMessage() {
     const userInput = document.getElementById('user-input');
     const chatMessages = document.getElementById('chat-messages');
+    if (!userInput || !chatMessages) return;
     const text = userInput.value.trim();
 
     if (!text) return;
